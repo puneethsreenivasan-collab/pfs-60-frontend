@@ -1,0 +1,21 @@
+.cart-container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.cart-card{
+    width: 80%;
+    height: 200px;
+    background-color: #d3d3dd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}

@@ -1,0 +1,17 @@
+.mensprocontainer{
+    height: auto;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.mensprocard{
+    height: 350px;
+    width: 250px;
+    background-color: #0000ff;
+    border: 5px solid gray;
+}
