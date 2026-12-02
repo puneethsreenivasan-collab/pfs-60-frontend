@@ -4,7 +4,7 @@ import axios from "axios";
 import { Link } from "react-router-dom";
 const Mens = () => {
   // 1 store the url in the variable
-  const coverImage_url = "http://localhost:5000/coverImages";
+  const coverImage_url = "https://pfs-60-backend.onrender.com/coverImages";
   // 2 crate a state to store the data
   let [coverImages, setCoverImages] = useState([]);
   const getCoverImages = () => {

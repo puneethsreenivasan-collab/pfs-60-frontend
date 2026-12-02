@@ -7,13 +7,13 @@ import { addToCart } from "../../../redux/CreateSlice";
 // import { Link } from "react-router-dom";
 const MensPro = () => {
 
-let Cart_url = "http://localhost:5000/cartItems"
+let Cart_url = "https://pfs-60-backend.onrender.com/cartItems"
 
 
   const dispatch = useDispatch();
 
   // 1 store the url in the variable
-  const productlist_url = "http://localhost:5000/productsList";
+  const productlist_url = "https://pfs-60-backend.onrender.com/productsList";
   // 2 crate a state to store the data
   let [productlist, setProductList] = useState([]);
   const getProductList = () => {

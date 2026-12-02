@@ -5,6 +5,7 @@ import "../styles/register.css";
 import { Link } from "react-router-dom";
 
 const Register = () => {
+
     const [userData, setUserData] = useState({
         UserName: "",
         FirstName: "",
@@ -123,7 +124,7 @@ const Register = () => {
         try {
             // Get existing users
             const response = await axios.get(
-                "http://localhost:5000/users"
+                "https://pfs-60-backend.onrender.com/users"
             );
 
             const users = response.data;

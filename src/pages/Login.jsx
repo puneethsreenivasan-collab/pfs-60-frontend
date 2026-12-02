@@ -9,7 +9,7 @@ const Login = () => {
 
   let navigate = useNavigate();
 
-  let Users_url = "http://localhost:5000/users";
+  let Users_url = "https://pfs-60-backend.onrender.com/users";
 
   // Submit form
   const handleSubmit = (x) => {

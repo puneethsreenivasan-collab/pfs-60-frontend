@@ -9,7 +9,7 @@ const Cart = () => {
   let dispatch = useDispatch();
 
   let [cart_data, setCart_data] = useState([]);
-  let cart_url = "http://localhost:5000/cartItems";
+  let cart_url = "https://pfs-60-backend.onrender.com/cartItems";
   const getCart = () => {
     axios
       .get(cart_url)
